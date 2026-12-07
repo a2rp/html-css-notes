@@ -2,7 +2,24 @@
 
 A beginner-friendly learning path for building clear, accessible, responsive web pages. Learn how HTML gives content meaning and how CSS shapes typography, color, layout, and interaction through original explanations, practical examples, solved exercises, and worked coding challenges.
 
-The course contains 56 chapters. Work through them in order, type and adjust the examples, and test pages with a keyboard and at different viewport widths. No external reference links are included in these notes.
+The course contains 56 chapters, from the first page structure through modern CSS, accessibility, performance, and testing. Work through them in order, type and adjust the examples, and test pages with a keyboard and at different viewport widths. These notes are self-contained and include no external reference links.
+
+## What you will learn
+
+- Structure content with meaningful HTML and connect pages, media, and forms.
+- Style readable interfaces with CSS selectors, the cascade, typography, color, and sizing.
+- Create flexible layouts with normal flow, positioning, flexbox, and grid.
+- Make pages adapt to different screens, user preferences, and container sizes.
+- Improve accessibility, performance, maintainability, and confidence through testing.
+- Practice by building a responsive landing page and solving the included review tasks.
+
+## What each chapter includes
+
+Chapters are written for beginners and introduce the goal before adding details. They use small examples that can be copied into a local HTML and CSS project, explain what the browser does, and call out common mistakes. Each chapter also includes practice questions or exercises and a coding challenge with its solution so you can compare your own attempt.
+
+## Prerequisites
+
+No prior HTML or CSS experience is required. You should be comfortable creating folders and files and opening a page in a browser. Chapter 003 walks through a simple workspace setup.
 
 ## How to use these notes
 
@@ -121,3 +138,7 @@ Keep the first project small. Use semantic HTML, connect one stylesheet, and add
 - [ ] Include keyboard access, visible focus, readable contrast, and reduced-motion support.
 - [ ] Review performance and debug layout problems methodically.
 - [ ] Complete the landing-page challenge and final knowledge check.
+
+## License
+
+This repository is available under the MIT License. See [LICENSE](LICENSE) for the terms.
