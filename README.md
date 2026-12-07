@@ -2,7 +2,7 @@
 
 A beginner-friendly learning path for building clear, accessible, responsive web pages. Learn how HTML gives content meaning and how CSS shapes typography, color, layout, and interaction through original explanations, practical examples, solved exercises, and worked coding challenges.
 
-The course contains 40 chapters. Work through them in order, type and adjust the examples, and test pages with a keyboard and at different viewport widths. No external reference links are included in these notes.
+The course contains 56 chapters. Work through them in order, type and adjust the examples, and test pages with a keyboard and at different viewport widths. No external reference links are included in these notes.
 
 ## How to use these notes
 
@@ -74,6 +74,31 @@ The course contains 40 chapters. Work through them in order, type and adjust the
 - [Chapter 038 - Build a Responsive Landing Page](chapters/038-build-a-responsive-landing-page.md)
 - [Chapter 039 - Practice with Solved HTML and CSS Exercises](chapters/039-practice-with-solved-html-and-css-exercises.md)
 - [Chapter 040 - Check Your Understanding with a Solved Quiz](chapters/040-check-your-understanding-with-a-solved-quiz.md)
+
+### Deeper HTML, media, and accessibility
+
+- [Chapter 041 - Name and Describe Your Web Pages](chapters/041-name-and-describe-your-web-pages.md)
+- [Chapter 042 - Use Semantic Elements for Specific Meaning](chapters/042-use-semantic-elements-for-specific-meaning.md)
+- [Chapter 043 - Build Complete Forms with Native Controls](chapters/043-build-complete-forms-with-native-controls.md)
+- [Chapter 044 - Serve the Right Image for Each Screen](chapters/044-serve-the-right-image-for-each-screen.md)
+- [Chapter 045 - Add Audio, Video, and Embedded Content](chapters/045-add-audio-video-and-embedded-content.md)
+
+### Deeper CSS layout and styling
+
+- [Chapter 046 - Choose CSS Units and Sizing Rules](chapters/046-choose-css-units-and-sizing-rules.md)
+- [Chapter 047 - Target Elements with Advanced Selectors](chapters/047-target-elements-with-advanced-selectors.md)
+- [Chapter 048 - Adapt to Screen Preferences and Print](chapters/048-adapt-to-screen-preferences-and-print.md)
+- [Chapter 049 - Manage Overflow, Scrolling, and Stacking](chapters/049-manage-overflow-scrolling-and-stacking.md)
+- [Chapter 050 - Use Logical Properties for International Layouts](chapters/050-use-logical-properties-for-international-layouts.md)
+- [Chapter 051 - Load Custom Fonts with Fallbacks](chapters/051-load-custom-fonts-with-fallbacks.md)
+- [Chapter 052 - Use Progressive Enhancement and Fallbacks](chapters/052-use-progressive-enhancement-and-fallbacks.md)
+
+### Validation and modern CSS
+
+- [Chapter 053 - Validate HTML and Audit Accessibility](chapters/053-validate-html-and-audit-accessibility.md)
+- [Chapter 054 - Adapt Components with Container Queries](chapters/054-adapt-components-with-container-queries.md)
+- [Chapter 055 - Organize CSS with Layers and Nesting](chapters/055-organize-css-with-layers-and-nesting.md)
+- [Chapter 056 - Control Animation Timing and States](chapters/056-control-animation-timing-and-states.md)
 
 ## Suggested project structure
 
