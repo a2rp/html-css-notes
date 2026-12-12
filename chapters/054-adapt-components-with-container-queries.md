@@ -75,3 +75,7 @@ Named containers can make a rule's intent easier to follow when a page contains 
 - Use container queries for components that can live in differently sized regions.
 - Give the parent a query container and style its descendants.
 - Keep the default layout useful before the query condition is met.
+
+## References
+
+- [MDN: CSS container queries](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries)

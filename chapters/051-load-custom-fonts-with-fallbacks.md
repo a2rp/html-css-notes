@@ -82,3 +82,7 @@ h1, h2 { font-family: "Garden Sans", system-ui, sans-serif; font-weight: 700; }
 - Keep font files local when that fits the project.
 - Provide robust fallback fonts and display text while loading.
 - Avoid loading unused weights and oversized font families.
+
+## References
+
+- [MDN: Web fonts](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Text_styling/Web_fonts)

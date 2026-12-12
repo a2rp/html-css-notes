@@ -71,3 +71,7 @@ This progress cue repeats only twice. Reduced-motion settings remove the movemen
 - Specify timing and repetition deliberately.
 - Use fill mode only when the before or after state needs it.
 - Keep essential status information in text and respect reduced-motion preferences.
+
+## References
+
+- [MDN: CSS transitions](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_transitions/Using_CSS_transitions)

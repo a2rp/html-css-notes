@@ -67,3 +67,7 @@ Review checklist:
 - Combine automated checks with manual review.
 - Test keyboard, zoom, form errors, and realistic content.
 - Verify the meaning of labels and alternative text, not just their presence.
+
+## References
+
+- [W3C Nu HTML Checker](https://validator.w3.org/nu/)

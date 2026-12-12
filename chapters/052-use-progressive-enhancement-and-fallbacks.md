@@ -65,3 +65,7 @@ The page still communicates the next step when video playback is unavailable. Es
 - Build a meaningful HTML foundation before adding visual enhancements.
 - Provide a usable fallback for optional layout and media features.
 - Test the browser and input combinations your audience needs to use.
+
+## References
+
+- [MDN: Progressive enhancement](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)

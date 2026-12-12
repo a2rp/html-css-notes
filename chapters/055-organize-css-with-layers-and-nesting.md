@@ -79,3 +79,7 @@ The `&` represents the parent selector. The nested rules above correspond to `.c
 - Use layer order to make rule priority intentional.
 - Remember that unlayered normal styles outrank layered normal styles.
 - Keep nested selectors shallow and predictable.
+
+## References
+
+- [MDN: CSS cascade layers](https://developer.mozilla.org/en-US/docs/Web/CSS/@layer)
