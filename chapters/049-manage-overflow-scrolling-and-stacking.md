@@ -58,3 +58,7 @@ The code sample can scroll horizontally instead of widening the entire page. Lon
 - Choose an overflow behavior that keeps content reachable.
 - Treat stacking contexts as local layers.
 - Use sticky positioning with a clear inset and check that ancestors do not interfere.
+
+## References
+
+- [MDN: CSS overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)

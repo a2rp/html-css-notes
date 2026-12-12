@@ -59,3 +59,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 031 - Animate Interface Details Carefully](031-animate-interface-details-carefully.md) | [Next: Chapter 033 - Make Interfaces Accessible to More People](033-make-interfaces-accessible-to-more-people.md)
+
+## References
+
+- [MDN: CSS filters](https://developer.mozilla.org/en-US/docs/Web/CSS/filter)

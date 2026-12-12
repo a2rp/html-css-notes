@@ -67,3 +67,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 033 - Make Interfaces Accessible to More People](033-make-interfaces-accessible-to-more-people.md) | [Next: Chapter 035 - Keep Pages Fast and Lightweight](035-keep-pages-fast-and-lightweight.md)
+
+## References
+
+- [MDN: CSS custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties)

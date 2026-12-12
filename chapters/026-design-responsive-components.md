@@ -62,3 +62,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 025 - Make Pages Responsive](025-make-pages-responsive.md) | [Next: Chapter 027 - Reuse Values with CSS Custom Properties](027-reuse-values-with-css-custom-properties.md)
+
+## References
+
+- [MDN: Responsive design](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design)

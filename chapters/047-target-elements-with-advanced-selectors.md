@@ -61,3 +61,7 @@ tbody tr:nth-child(even) { background: #f2f6f3; }
 - Use combinators to express relationships in the document tree.
 - Use pseudo-classes for states and structural patterns.
 - Keep essential content in HTML rather than generated CSS content.
+
+## References
+
+- [MDN: CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors)

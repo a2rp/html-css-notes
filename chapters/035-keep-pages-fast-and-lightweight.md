@@ -62,3 +62,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 034 - Create a Small Design System](034-create-a-small-design-system.md) | [Next: Chapter 036 - Debug and Test Layouts Systematically](036-debug-and-test-layouts-systematically.md)
+
+## References
+
+- [web.dev: Fast load times](https://web.dev/fast/)

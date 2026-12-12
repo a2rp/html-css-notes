@@ -65,3 +65,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 039 - Practice with Solved HTML and CSS Exercises](039-practice-with-solved-html-and-css-exercises.md)
+
+## References
+
+- [MDN: Learn web development](https://developer.mozilla.org/en-US/docs/Learn_web_development)

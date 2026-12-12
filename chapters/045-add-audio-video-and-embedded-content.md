@@ -72,3 +72,7 @@ Audio controls let the listener choose whether to play. The iframe title explain
 - Give people control over audio and video playback.
 - Provide captions and equivalent text for meaningful media.
 - Give embedded frames a clear title and avoid unnecessary permissions.
+
+## References
+
+- [MDN: Video and audio content](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_video_and_audio)

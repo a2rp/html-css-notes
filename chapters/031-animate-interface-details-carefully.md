@@ -62,3 +62,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 030 - Transform Elements with Purpose](030-transform-elements-with-purpose.md) | [Next: Chapter 032 - Apply Visual Effects Without Hiding Content](032-apply-visual-effects-without-hiding-content.md)
+
+## References
+
+- [MDN: CSS animations](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations/Using_CSS_animations)

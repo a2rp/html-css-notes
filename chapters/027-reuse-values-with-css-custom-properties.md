@@ -62,3 +62,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 026 - Design Responsive Components](026-design-responsive-components.md) | [Next: Chapter 028 - Use CSS Functions for Flexible Values](028-use-css-functions-for-flexible-values.md)
+
+## References
+
+- [MDN: CSS custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables/Using_custom_properties)

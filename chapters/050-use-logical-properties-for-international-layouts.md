@@ -66,3 +66,7 @@ The inline and block edges adapt to writing mode. In a right-to-left context, in
 - Prefer logical edges when layout follows reading direction.
 - Set language and direction on the relevant document or section.
 - Test mixed-direction text, numbers, icons, and controls in context.
+
+## References
+
+- [MDN: CSS logical properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_logical_properties_and_values)

@@ -74,3 +74,7 @@ body { color: var(--ink); background: var(--surface); }
 - Use content-driven breakpoints.
 - Respect reduced-motion and color-scheme preferences.
 - Review the printed page instead of assuming screen styles work on paper.
+
+## References
+
+- [MDN: prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion)

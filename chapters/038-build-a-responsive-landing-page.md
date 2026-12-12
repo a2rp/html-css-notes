@@ -77,3 +77,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 037 - Use the Right Tools for the Job](037-use-the-right-tools-for-the-job.md) | [Next: Chapter 039 - Practice with Solved HTML and CSS Exercises](039-practice-with-solved-html-and-css-exercises.md)
+
+## References
+
+- [MDN: CSS layout](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout)

@@ -89,3 +89,7 @@ Radio buttons with the same name form one choice group. A select menu should inc
 - Labels and names serve different purposes, and both matter.
 - Group related controls with `fieldset` and `legend`.
 - Native validation helps people, but submitted data still needs server-side validation.
+
+## References
+
+- [MDN: HTML forms](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms)

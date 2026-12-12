@@ -66,3 +66,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 035 - Keep Pages Fast and Lightweight](035-keep-pages-fast-and-lightweight.md) | [Next: Chapter 037 - Use the Right Tools for the Job](037-use-the-right-tools-for-the-job.md)
+
+## References
+
+- [MDN: CSS debugging](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Debugging_CSS)

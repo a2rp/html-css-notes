@@ -71,3 +71,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 032 - Apply Visual Effects Without Hiding Content](032-apply-visual-effects-without-hiding-content.md) | [Next: Chapter 034 - Create a Small Design System](034-create-a-small-design-system.md)
+
+## References
+
+- [MDN: Accessibility](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility)

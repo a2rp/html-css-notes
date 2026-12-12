@@ -72,3 +72,7 @@ The machine-readable `datetime` value is unambiguous even if the visible date is
 - Select elements by meaning, then style their appearance with CSS.
 - Use machine-readable date values when dates matter.
 - Native disclosure elements are useful for optional details.
+
+## References
+
+- [MDN: HTML semantic elements](https://developer.mozilla.org/en-US/docs/Glossary/Semantics#semantics_in_html)

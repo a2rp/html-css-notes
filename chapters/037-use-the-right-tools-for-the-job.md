@@ -78,3 +78,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 036 - Debug and Test Layouts Systematically](036-debug-and-test-layouts-systematically.md) | [Next: Chapter 038 - Build a Responsive Landing Page](038-build-a-responsive-landing-page.md)
+
+## References
+
+- [MDN: Web development tools](https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup)

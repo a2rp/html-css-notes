@@ -61,3 +61,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 029 - Add Clear State Transitions](029-add-clear-state-transitions.md) | [Next: Chapter 031 - Animate Interface Details Carefully](031-animate-interface-details-carefully.md)
+
+## References
+
+- [MDN: CSS transform](https://developer.mozilla.org/en-US/docs/Web/CSS/transform)

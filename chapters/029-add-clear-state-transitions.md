@@ -62,3 +62,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 028 - Use CSS Functions for Flexible Values](028-use-css-functions-for-flexible-values.md) | [Next: Chapter 030 - Transform Elements with Purpose](030-transform-elements-with-purpose.md)
+
+## References
+
+- [MDN: CSS transitions](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_transitions/Using_CSS_transitions)

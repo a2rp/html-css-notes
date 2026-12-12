@@ -73,3 +73,7 @@ These optional social metadata fields provide a title, summary, and content type
 - Give each page a useful, distinct title and summary.
 - Include character encoding and viewport metadata.
 - Keep previews accurate and aligned with visible content.
+
+## References
+
+- [MDN: Document metadata](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Webpage_metadata)

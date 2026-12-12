@@ -70,3 +70,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 038 - Build a Responsive Landing Page](038-build-a-responsive-landing-page.md) | [Next: Chapter 040 - Check Your Understanding with a Solved Quiz](040-check-your-understanding-with-a-solved-quiz.md)
+
+## References
+
+- [MDN: Learn web development](https://developer.mozilla.org/en-US/docs/Learn_web_development)

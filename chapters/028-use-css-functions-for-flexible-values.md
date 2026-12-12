@@ -60,3 +60,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 027 - Reuse Values with CSS Custom Properties](027-reuse-values-with-css-custom-properties.md) | [Next: Chapter 029 - Add Clear State Transitions](029-add-clear-state-transitions.md)
+
+## References
+
+- [MDN: CSS values and units](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Values_and_units)

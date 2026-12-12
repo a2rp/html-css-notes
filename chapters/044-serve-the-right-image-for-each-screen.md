@@ -71,3 +71,7 @@ Use `picture` for art direction, such as a crop that keeps the important subject
 - Match image candidates to the layout's actual rendered size.
 - Use `picture` when the crop or art direction should change.
 - Preserve meaningful alternative text and dimensions on the fallback image.
+
+## References
+
+- [MDN: Responsive images](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_images#responsive_images)

@@ -63,3 +63,7 @@ Viewport units can help size a hero, but do not assume that viewport height alwa
 - Match the unit to the value's job and the user's scaling needs.
 - Use intrinsic and bounded sizing to avoid rigid layouts.
 - Test text zoom and narrow screens, not only the default viewport.
+
+## References
+
+- [MDN: CSS values and units](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Values_and_units)
