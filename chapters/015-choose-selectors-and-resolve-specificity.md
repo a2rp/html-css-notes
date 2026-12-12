@@ -64,3 +64,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 014 - Write CSS Rules That Are Easy to Maintain](014-write-css-rules-that-are-easy-to-maintain.md) | [Next: Chapter 016 - Follow the Cascade and Inheritance](016-follow-the-cascade-and-inheritance.md)
+
+## References
+
+- [MDN: CSS selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_selectors)

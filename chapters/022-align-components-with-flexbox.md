@@ -60,3 +60,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 021 - Place Elements with CSS Positioning](021-place-elements-with-css-positioning.md) | [Next: Chapter 023 - Arrange Page Regions with CSS Grid](023-arrange-page-regions-with-css-grid.md)
+
+## References
+
+- [MDN: Flexbox](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox)

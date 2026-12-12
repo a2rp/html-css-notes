@@ -61,3 +61,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 015 - Choose Selectors and Resolve Specificity](015-choose-selectors-and-resolve-specificity.md) | [Next: Chapter 017 - Set Readable Typography](017-set-readable-typography.md)
+
+## References
+
+- [MDN: Cascade, specificity, and inheritance](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Cascade_layers)

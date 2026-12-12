@@ -71,3 +71,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 005 - Use a Reliable Page-Building Workflow](005-use-a-reliable-page-building-workflow.md) | [Next: Chapter 007 - Give Every Document a Clear Structure](007-give-every-document-a-clear-structure.md)
+
+## References
+
+- [MDN: Learn web development](https://developer.mozilla.org/en-US/docs/Learn_web_development)

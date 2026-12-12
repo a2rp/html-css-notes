@@ -64,3 +64,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 013 - Build Reusable Page Components](013-build-reusable-page-components.md) | [Next: Chapter 015 - Choose Selectors and Resolve Specificity](015-choose-selectors-and-resolve-specificity.md)
+
+## References
+
+- [MDN: CSS building blocks](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics)

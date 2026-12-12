@@ -74,3 +74,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 012 - Create Forms People Can Complete](012-create-forms-people-can-complete.md) | [Next: Chapter 014 - Write CSS Rules That Are Easy to Maintain](014-write-css-rules-that-are-easy-to-maintain.md)
+
+## References
+
+- [MDN: HTML elements reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements)

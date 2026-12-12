@@ -65,3 +65,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 006 - Build with Core HTML and CSS Ideas](006-build-with-core-html-and-css-ideas.md) | [Next: Chapter 008 - Make Text Content Easy to Scan](008-make-text-content-easy-to-scan.md)
+
+## References
+
+- [MDN: Document and website structure](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents)

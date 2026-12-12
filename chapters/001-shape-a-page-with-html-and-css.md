@@ -76,3 +76,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Next: Chapter 002 - Understand the HTML and CSS Partnership](002-understand-the-html-and-css-partnership.md)
+
+## References
+
+- [MDN: HTML basics](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content)

@@ -76,3 +76,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 003 - Prepare a Simple Workspace](003-prepare-a-simple-workspace.md) | [Next: Chapter 005 - Use a Reliable Page-Building Workflow](005-use-a-reliable-page-building-workflow.md)
+
+## References
+
+- [MDN: Your first website](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website)

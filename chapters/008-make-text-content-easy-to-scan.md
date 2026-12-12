@@ -66,3 +66,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 007 - Give Every Document a Clear Structure](007-give-every-document-a-clear-structure.md) | [Next: Chapter 009 - Organize Collections and Tabular Data](009-organize-collections-and-tabular-data.md)
+
+## References
+
+- [MDN: HTML text fundamentals](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Headings_and_paragraphs)

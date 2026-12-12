@@ -60,3 +60,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 018 - Build Color and Background Systems](018-build-color-and-background-systems.md) | [Next: Chapter 020 - Understand Normal Flow and Layout](020-understand-normal-flow-and-layout.md)
+
+## References
+
+- [MDN: The box model](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Box_model)

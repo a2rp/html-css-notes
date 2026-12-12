@@ -59,3 +59,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 022 - Align Components with Flexbox](022-align-components-with-flexbox.md) | [Next: Chapter 024 - Choose Reliable Layout Patterns](024-choose-reliable-layout-patterns.md)
+
+## References
+
+- [MDN: CSS Grid](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Grids)

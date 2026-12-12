@@ -68,3 +68,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 001 - Shape a Page with HTML and CSS](001-shape-a-page-with-html-and-css.md) | [Next: Chapter 003 - Prepare a Simple Workspace](003-prepare-a-simple-workspace.md)
+
+## References
+
+- [MDN: CSS first steps](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics)

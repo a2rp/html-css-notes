@@ -74,3 +74,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 002 - Understand the HTML and CSS Partnership](002-understand-the-html-and-css-partnership.md) | [Next: Chapter 004 - Write Your First Complete Web Page](004-write-your-first-complete-web-page.md)
+
+## References
+
+- [MDN: Getting started with the web](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website)

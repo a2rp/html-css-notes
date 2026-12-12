@@ -62,3 +62,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 008 - Make Text Content Easy to Scan](008-make-text-content-easy-to-scan.md) | [Next: Chapter 010 - Connect Pages with Helpful Navigation](010-connect-pages-with-helpful-navigation.md)
+
+## References
+
+- [MDN: HTML tables](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_table_basics)

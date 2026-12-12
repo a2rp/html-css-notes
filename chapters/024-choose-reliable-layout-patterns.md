@@ -60,3 +60,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 023 - Arrange Page Regions with CSS Grid](023-arrange-page-regions-with-css-grid.md) | [Next: Chapter 025 - Make Pages Responsive](025-make-pages-responsive.md)
+
+## References
+
+- [MDN: CSS layout](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout)

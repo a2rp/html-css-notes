@@ -65,3 +65,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 009 - Organize Collections and Tabular Data](009-organize-collections-and-tabular-data.md) | [Next: Chapter 011 - Present Images and Media with Context](011-present-images-and-media-with-context.md)
+
+## References
+
+- [MDN: Creating links](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Creating_links)

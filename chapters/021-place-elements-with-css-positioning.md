@@ -60,3 +60,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 020 - Understand Normal Flow and Layout](020-understand-normal-flow-and-layout.md) | [Next: Chapter 022 - Align Components with Flexbox](022-align-components-with-flexbox.md)
+
+## References
+
+- [MDN: Positioning](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Positioning)

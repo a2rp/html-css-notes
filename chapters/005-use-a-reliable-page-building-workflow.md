@@ -70,3 +70,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 004 - Write Your First Complete Web Page](004-write-your-first-complete-web-page.md) | [Next: Chapter 006 - Build with Core HTML and CSS Ideas](006-build-with-core-html-and-css-ideas.md)
+
+## References
+
+- [MDN: Getting started with the web](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website)

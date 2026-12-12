@@ -63,3 +63,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 017 - Set Readable Typography](017-set-readable-typography.md) | [Next: Chapter 019 - Understand the Box Model](019-understand-the-box-model.md)
+
+## References
+
+- [MDN: CSS colors](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_colors)

@@ -60,3 +60,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 024 - Choose Reliable Layout Patterns](024-choose-reliable-layout-patterns.md) | [Next: Chapter 026 - Design Responsive Components](026-design-responsive-components.md)
+
+## References
+
+- [MDN: Responsive design](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Responsive_Design)

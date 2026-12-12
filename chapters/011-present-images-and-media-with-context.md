@@ -63,3 +63,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 010 - Connect Pages with Helpful Navigation](010-connect-pages-with-helpful-navigation.md) | [Next: Chapter 012 - Create Forms People Can Complete](012-create-forms-people-can-complete.md)
+
+## References
+
+- [MDN: Images in HTML](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_images)

@@ -67,3 +67,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 011 - Present Images and Media with Context](011-present-images-and-media-with-context.md) | [Next: Chapter 013 - Build Reusable Page Components](013-build-reusable-page-components.md)
+
+## References
+
+- [MDN: Your first form](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Your_first_form)

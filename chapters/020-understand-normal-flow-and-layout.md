@@ -63,3 +63,7 @@ Check the result by opening the page at a narrow and a wide viewport, moving thr
 ---
 
 [Previous: Chapter 019 - Understand the Box Model](019-understand-the-box-model.md) | [Next: Chapter 021 - Place Elements with CSS Positioning](021-place-elements-with-css-positioning.md)
+
+## References
+
+- [MDN: Introduction to CSS layout](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Introduction)
